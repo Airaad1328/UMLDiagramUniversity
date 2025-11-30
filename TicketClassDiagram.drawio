@@ -1,0 +1,255 @@
+<mxfile host="app.diagrams.net" agent="Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/142.0.0.0 Safari/537.36" version="29.2.1">
+  <diagram name="Страница — 1" id="Z89N2t9cRChaB1XKRWXE">
+    <mxGraphModel dx="1414" dy="804" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="1" pageScale="1" pageWidth="827" pageHeight="1169" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="tHeTybXH7yzmQfIstPea-1" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=20;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="abstarct Ticket" vertex="1">
+          <mxGeometry height="140" width="250" x="240" y="230" as="geometry">
+            <mxRectangle height="30" width="70" x="240" y="230" as="alternateBounds" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="tHeTybXH7yzmQfIstPea-2" parent="tHeTybXH7yzmQfIstPea-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: Long" vertex="1">
+          <mxGeometry height="26" width="250" y="20" as="geometry" />
+        </mxCell>
+        <mxCell id="tHeTybXH7yzmQfIstPea-3" parent="tHeTybXH7yzmQfIstPea-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- price: float" vertex="1">
+          <mxGeometry height="26" width="250" y="46" as="geometry" />
+        </mxCell>
+        <mxCell id="tHeTybXH7yzmQfIstPea-4" parent="tHeTybXH7yzmQfIstPea-1" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- from: String&lt;div&gt;- to: String&lt;/div&gt;&lt;div&gt;- departure: LocalDateTime&lt;/div&gt;&lt;div&gt;- arrival: LocalDateTime&lt;/div&gt;" vertex="1">
+          <mxGeometry height="68" width="250" y="72" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-5" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="class User" vertex="1">
+          <mxGeometry height="160" width="140" x="640" y="230" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-6" parent="Bs3cv_gMsDg8qB8fYxFb-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- id: Long" vertex="1">
+          <mxGeometry height="26" width="140" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-7" parent="Bs3cv_gMsDg8qB8fYxFb-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- name: String" vertex="1">
+          <mxGeometry height="26" width="140" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-8" parent="Bs3cv_gMsDg8qB8fYxFb-5" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- surrname: String&lt;div&gt;- sex: String&lt;/div&gt;&lt;div&gt;- age: int&lt;/div&gt;&lt;div&gt;- telephone: String&lt;/div&gt;&lt;div&gt;- tickets: List&amp;lt;Ticket&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="82" width="140" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-14" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="class AviaTicket" vertex="1">
+          <mxGeometry height="140" width="140" x="110" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-15" parent="Bs3cv_gMsDg8qB8fYxFb-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- flight: String" vertex="1">
+          <mxGeometry height="26" width="140" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-16" parent="Bs3cv_gMsDg8qB8fYxFb-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- gate: String" vertex="1">
+          <mxGeometry height="26" width="140" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-17" parent="Bs3cv_gMsDg8qB8fYxFb-14" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- seat: String&lt;div&gt;- class: String&lt;/div&gt;&lt;div&gt;-airport: String&amp;nbsp;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="140" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-18" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="class BusTicket" vertex="1">
+          <mxGeometry height="140" width="140" x="300" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-19" parent="Bs3cv_gMsDg8qB8fYxFb-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- busModel: String" vertex="1">
+          <mxGeometry height="26" width="140" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-20" parent="Bs3cv_gMsDg8qB8fYxFb-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- busNumber: String" vertex="1">
+          <mxGeometry height="26" width="140" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-21" parent="Bs3cv_gMsDg8qB8fYxFb-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- seat: String&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- busStation: String&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="140" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-22" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=26;fillColor=none;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="class BusTicket" vertex="1">
+          <mxGeometry height="140" width="140" x="480" y="460" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-23" parent="Bs3cv_gMsDg8qB8fYxFb-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- train: String" vertex="1">
+          <mxGeometry height="26" width="140" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-24" parent="Bs3cv_gMsDg8qB8fYxFb-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- platform: int" vertex="1">
+          <mxGeometry height="26" width="140" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-25" parent="Bs3cv_gMsDg8qB8fYxFb-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- seat: String&lt;div&gt;&lt;span style=&quot;background-color: transparent; color: light-dark(rgb(0, 0, 0), rgb(255, 255, 255));&quot;&gt;- trainStation: String&amp;nbsp;&lt;/span&gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="62" width="140" y="78" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-32" edge="1" parent="1" source="tHeTybXH7yzmQfIstPea-4" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0.512;exitY=1.01;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="Bs3cv_gMsDg8qB8fYxFb-22" value="Extends">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="400" y="480" as="sourcePoint" />
+            <mxPoint x="560" y="480" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-33" edge="1" parent="1" source="tHeTybXH7yzmQfIstPea-4" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0.512;exitY=1;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="Bs3cv_gMsDg8qB8fYxFb-14" value="Extends">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="290" y="430" as="sourcePoint" />
+            <mxPoint x="472" y="489" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-34" edge="1" parent="1" source="tHeTybXH7yzmQfIstPea-4" style="endArrow=block;endSize=16;endFill=0;html=1;rounded=0;exitX=0.508;exitY=1.01;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="Bs3cv_gMsDg8qB8fYxFb-18" value="">
+          <mxGeometry relative="1" width="160" x="0.0041" as="geometry">
+            <mxPoint as="offset" />
+            <mxPoint x="730" y="430" as="sourcePoint" />
+            <mxPoint x="912" y="489" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-36" edge="1" parent="1" source="tHeTybXH7yzmQfIstPea-2" style="endArrow=diamondThin;endFill=1;endSize=24;html=1;rounded=0;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;" target="Bs3cv_gMsDg8qB8fYxFb-6" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="370" y="490" as="sourcePoint" />
+            <mxPoint x="620" y="310" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-37" connectable="0" parent="Bs3cv_gMsDg8qB8fYxFb-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.4074" y="-1" as="geometry">
+            <mxPoint x="5" y="-12" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-38" connectable="0" parent="Bs3cv_gMsDg8qB8fYxFb-36" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="0...*" vertex="1">
+          <mxGeometry relative="1" x="-0.6719" y="1" as="geometry">
+            <mxPoint x="-4" y="-13" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-40" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="class TicketController" vertex="1">
+          <mxGeometry height="200" width="290" x="980" y="180" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-41" parent="Bs3cv_gMsDg8qB8fYxFb-40" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- ticketServiceRegistry: Map&amp;lt;String,TicketService&amp;gt;" vertex="1">
+          <mxGeometry height="26" width="290" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-42" parent="Bs3cv_gMsDg8qB8fYxFb-40" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="290" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-43" parent="Bs3cv_gMsDg8qB8fYxFb-40" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="POST METHOD(&quot;/air&quot;)&lt;br&gt;+ buyAirTicket(ticketID):ResponseEntity&lt;div&gt;POST METHOD(&quot;/train&quot;)&lt;/div&gt;&lt;div&gt;+ buyTrainTicket(ticketID):ResponseEntity&lt;/div&gt;&lt;div&gt;POST METHOD(&quot;/bus&quot;)&lt;/div&gt;&lt;div&gt;+ buyBusTicket(ticketID):ResponseEntity&lt;/div&gt;&lt;div&gt;GET METHOD&lt;/div&gt;&lt;div&gt;+ getAllUserTickets():ResponseEntity&lt;/div&gt;" vertex="1">
+          <mxGeometry height="140" width="290" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-48" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="interface TicketService&amp;lt;T&amp;gt;" vertex="1">
+          <mxGeometry height="100" width="210" x="1030" y="480" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-50" parent="Bs3cv_gMsDg8qB8fYxFb-48" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="210" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-51" parent="Bs3cv_gMsDg8qB8fYxFb-48" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ buyTicket(Long ticketId): T&lt;div&gt;+getAllUserTickets(): List&amp;lt;T&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="66" width="210" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-60" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;AirTicketService&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="280" x="680" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-61" parent="Bs3cv_gMsDg8qB8fYxFb-60" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- airTicketRepository: airTicketRepository" vertex="1">
+          <mxGeometry height="26" width="280" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-62" parent="Bs3cv_gMsDg8qB8fYxFb-60" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="280" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-63" parent="Bs3cv_gMsDg8qB8fYxFb-60" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ buyTicket(Long ticketId): AirTicket&lt;div&gt;+getAllUserTickets(): List&amp;lt;AirTicket&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="280" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-64" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;BusTicketService&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="280" x="990" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-65" parent="Bs3cv_gMsDg8qB8fYxFb-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- busTicketRepository: busTicketRepository" vertex="1">
+          <mxGeometry height="26" width="280" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-66" parent="Bs3cv_gMsDg8qB8fYxFb-64" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="280" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-67" parent="Bs3cv_gMsDg8qB8fYxFb-64" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ buyTicket(Long ticketId): BusTicket&lt;div&gt;+getAllUserTickets(): List&amp;lt;BusTicket&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="280" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-68" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="&lt;span style=&quot;font-weight: 400;&quot;&gt;TrainTicketService&lt;/span&gt;" vertex="1">
+          <mxGeometry height="110" width="280" x="1300" y="700" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-69" parent="Bs3cv_gMsDg8qB8fYxFb-68" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="- trainTicketRepository: trainTicketRepository" vertex="1">
+          <mxGeometry height="26" width="280" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-70" parent="Bs3cv_gMsDg8qB8fYxFb-68" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="280" y="52" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-71" parent="Bs3cv_gMsDg8qB8fYxFb-68" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ buyTicket(Long ticketId): TrainTicket&lt;div&gt;+getAllUserTickets(): List&amp;lt;TrainTicket&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="50" width="280" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-72" edge="1" parent="1" source="Bs3cv_gMsDg8qB8fYxFb-51" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0.45;exitY=1.042;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="Bs3cv_gMsDg8qB8fYxFb-60" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="1125" y="630" />
+              <mxPoint x="820" y="630" />
+            </Array>
+            <mxPoint x="1010" y="740" as="sourcePoint" />
+            <mxPoint x="1170" y="740" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-73" edge="1" parent="1" source="Bs3cv_gMsDg8qB8fYxFb-51" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0.462;exitY=1.061;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="Bs3cv_gMsDg8qB8fYxFb-68" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="1127" y="630" />
+              <mxPoint x="1440" y="630" />
+            </Array>
+            <mxPoint x="1505" y="610" as="sourcePoint" />
+            <mxPoint x="1200" y="727" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-74" edge="1" parent="1" source="Bs3cv_gMsDg8qB8fYxFb-51" style="endArrow=block;dashed=1;endFill=0;endSize=12;html=1;rounded=0;exitX=0.474;exitY=1.023;exitDx=0;exitDy=0;exitPerimeter=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;edgeStyle=orthogonalEdgeStyle;" target="Bs3cv_gMsDg8qB8fYxFb-64" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <Array as="points">
+              <mxPoint x="1130" y="630" />
+              <mxPoint x="1130" y="630" />
+            </Array>
+            <mxPoint x="1665" y="540" as="sourcePoint" />
+            <mxPoint x="1360" y="657" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-75" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="AirTicketRepository" vertex="1">
+          <mxGeometry height="90" width="280" x="680" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-77" parent="Bs3cv_gMsDg8qB8fYxFb-75" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="280" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-78" parent="Bs3cv_gMsDg8qB8fYxFb-75" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ addTicketToUser(Long ticketId)): AirTicket&lt;div&gt;+getAllUserTickets(): List&amp;lt;AirTicket&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="280" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-79" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="BusTicketRepository" vertex="1">
+          <mxGeometry height="90" width="280" x="1000" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-80" parent="Bs3cv_gMsDg8qB8fYxFb-79" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="280" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-81" parent="Bs3cv_gMsDg8qB8fYxFb-79" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ addTicketToUser(Long ticketId): BusTicket&lt;div&gt;+getAllUserTickets(): List&amp;lt;BusTicket&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="280" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-82" parent="1" style="swimlane;fontStyle=1;align=center;verticalAlign=top;childLayout=stackLayout;horizontal=1;startSize=26;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="TrainTicketRepository" vertex="1">
+          <mxGeometry height="90" width="280" x="1300" y="850" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-83" parent="Bs3cv_gMsDg8qB8fYxFb-82" style="line;strokeWidth=1;fillColor=none;align=left;verticalAlign=middle;spacingTop=-1;spacingLeft=3;spacingRight=3;rotatable=0;labelPosition=right;points=[];portConstraint=eastwest;strokeColor=inherit;" value="" vertex="1">
+          <mxGeometry height="8" width="280" y="26" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-84" parent="Bs3cv_gMsDg8qB8fYxFb-82" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=top;spacingLeft=4;spacingRight=4;overflow=hidden;rotatable=0;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;whiteSpace=wrap;html=1;" value="+ addTicketToUser(Long ticketId): TrainTicket&lt;div&gt;+getAllUserTickets(): List&amp;lt;TrainTicket&amp;gt;&lt;/div&gt;" vertex="1">
+          <mxGeometry height="56" width="280" y="34" as="geometry" />
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-85" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Bs3cv_gMsDg8qB8fYxFb-75" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="820" y="810" as="sourcePoint" />
+            <mxPoint x="1290" y="840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-86" edge="1" parent="1" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;entryX=0.5;entryY=0;entryDx=0;entryDy=0;" target="Bs3cv_gMsDg8qB8fYxFb-79" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="1140" y="808" as="sourcePoint" />
+            <mxPoint x="1290" y="840" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-87" edge="1" parent="1" source="Bs3cv_gMsDg8qB8fYxFb-71" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.51;exitY=1.029;exitDx=0;exitDy=0;exitPerimeter=0;" target="Bs3cv_gMsDg8qB8fYxFb-82" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="1070" y="870" as="sourcePoint" />
+            <mxPoint x="1230" y="870" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-88" edge="1" parent="1" source="Bs3cv_gMsDg8qB8fYxFb-48" style="endArrow=open;endFill=1;endSize=12;html=1;rounded=0;exitX=0.5;exitY=0;exitDx=0;exitDy=0;" value="">
+          <mxGeometry relative="1" width="160" as="geometry">
+            <mxPoint x="690" y="590" as="sourcePoint" />
+            <mxPoint x="1135" y="380" as="targetPoint" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-90" connectable="0" parent="Bs3cv_gMsDg8qB8fYxFb-88" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="0...*" vertex="1">
+          <mxGeometry relative="1" x="-0.4549" as="geometry">
+            <mxPoint x="25" as="offset" />
+          </mxGeometry>
+        </mxCell>
+        <mxCell id="Bs3cv_gMsDg8qB8fYxFb-91" connectable="0" parent="Bs3cv_gMsDg8qB8fYxFb-88" style="edgeLabel;html=1;align=center;verticalAlign=middle;resizable=0;points=[];" value="1" vertex="1">
+          <mxGeometry relative="1" x="0.4542" y="1" as="geometry">
+            <mxPoint x="16" as="offset" />
+          </mxGeometry>
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
